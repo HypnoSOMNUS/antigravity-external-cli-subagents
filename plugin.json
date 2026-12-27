@@ -1,0 +1,21 @@
+{
+  "name": "external-cli-subagents",
+  "displayName": "External CLI Subagents (Codex & DSH)",
+  "description": "Proactive parallel delegation rules and zero-dependency cross-platform Node.js helper for orchestrating local external CLIs (Codex & DSH) alongside built-in Antigravity subagents, with dynamic model discovery, task-adaptive effort tiers, and automatic fallback.",
+  "version": "0.3.0",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "HypnoSOMNUS",
+    "url": "https://github.com/HypnoSOMNUS"
+  },
+  "homepage": "https://github.com/HypnoSOMNUS/antigravity-external-cli-subagents",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/HypnoSOMNUS/antigravity-external-cli-subagents"
+  },
+  "suggestedPrompts": [
+    "Check available local Codex and DSH models via cli-subagent resolve",
+    "Fan out a parallel code review across security, correctness, and performance using built-in and external CLI subagents",
+    "Compare two architectural approaches in parallel with Codex and DSH read-only workers"
+  ]
+}

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+  </defs>
+  <!-- Squircle container with ~10% transparent outer margin -->
+  <rect x="26" y="26" width="204" height="204" rx="48" fill="url(#bgGrad)"/>
+  <!-- Fan-out orchestration lines from primary hub to 3 parallel worker nodes -->
+  <path d="M90 128 C118 128, 126 84, 158 84" fill="none" stroke="url(#accentGrad)" stroke-width="8" stroke-linecap="round"/>
+  <path d="M90 128 L158 128" fill="none" stroke="url(#accentGrad)" stroke-width="8" stroke-linecap="round"/>
+  <path d="M90 128 C118 128, 126 172, 158 172" fill="none" stroke="url(#accentGrad)" stroke-width="8" stroke-linecap="round"/>
+  <!-- Primary Coordinator Terminal Node -->
+  <rect x="52" y="100" width="48" height="56" rx="14" fill="#FFFFFF"/>
+  <path d="M64 118 L74 128 L64 138" fill="none" stroke="#0F172A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="78" y1="138" x2="88" y2="138" stroke="#0F172A" stroke-width="6" stroke-linecap="round"/>
+  <!-- Parallel Worker Nodes (Built-in / Codex / DSH) -->
+  <circle cx="176" cy="84" r="20" fill="#38BDF8"/>
+  <circle cx="176" cy="84" r="8" fill="#0F172A"/>
+  <circle cx="176" cy="128" r="20" fill="#FFFFFF"/>
+  <circle cx="176" cy="128" r="8" fill="#1E3A8A"/>
+  <circle cx="176" cy="172" r="20" fill="#34D399"/>
+  <circle cx="176" cy="172" r="8" fill="#0F172A"/>
+</svg>
